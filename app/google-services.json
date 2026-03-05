@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "270226036480",
+    "project_id": "janvoice1-c5b1c",
+    "storage_bucket": "janvoice1-c5b1c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:270226036480:android:c9e0be16b2502db4c4c5e5",
+        "android_client_info": {
+          "package_name": "com.example.janvoice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQS3C0Eg7mLiffoQyPNlxC7Smqla9jluA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

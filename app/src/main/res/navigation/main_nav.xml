@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.janvoice.ui.fragments.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_details"
+            app:destination="@id/problemDetailsFragment" />
+        <action
+            android:id="@+id/action_home_to_create"
+            app:destination="@id/navigation_create" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_create"
+        android:name="com.example.janvoice.ui.fragments.CreateProblemFragment"
+        android:label="Create Problem"
+        tools:layout="@layout/fragment_create_problem" />
+
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.example.janvoice.ui.fragments.NotificationsFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_notifications" />
+
+    <fragment
+        android:id="@+id/navigation_status"
+        android:name="com.example.janvoice.ui.fragments.StatusFragment"
+        android:label="Status"
+        tools:layout="@layout/fragment_status" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.example.janvoice.ui.fragments.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/problemDetailsFragment"
+        android:name="com.example.janvoice.ui.fragments.ProblemDetailsFragment"
+        android:label="Problem Details"
+        tools:layout="@layout/fragment_problem_details">
+        <argument
+            android:name="problemId"
+            app:argType="string" />
+    </fragment>
+</navigation>

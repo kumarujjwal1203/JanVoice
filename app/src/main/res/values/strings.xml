@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">JanVoice</string>
+    <string name="report_a_problem">Report a Problem</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="detailed_description">Detailed Description</string>
+    <string name="category">Category</string>
+    <string name="location">Location</string>
+    <string name="submit">Submit</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="report">Report</string>
+    <string name="mark_all_as_read">Mark all as read</string>
+    <string name="my_reports_status">My Reports Status</string>
+    <string name="tab_all">All</string>
+    <string name="tab_pending">Pending</string>
+    <string name="tab_in_progress">In Progress</string>
+    <string name="tab_resolved">Resolved</string>
+    <string name="tab_solved">Solved</string>
+    <string name="tab_rejected">Rejected</string>
+    <string name="no_reports_found">No reports yet. Create a report using the + button.</string>
+    <string name="resolution_progress">Resolution Progress</string>
+    <string name="timeline">Timeline</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="update">Update</string>
+    <string name="reported">Reported</string>
+    <string name="under_review">Under Review</string>
+    <string name="in_progress">In Progress</string>
+    <string name="resolved">Resolved</string>
+    <string name="add_update">Add Update</string>
+    <string name="update_hint">Enter your update or comment</string>
+    <string name="cancel">Cancel</string>
+    <string name="add">Add</string>
+</resources>
